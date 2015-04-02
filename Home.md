@@ -55,11 +55,6 @@ _this script can be found in demo project [HERE](https://github.com/Yash-Kansaga
 
 
 `
-    using UnityEngine;
-    using System.Collections;
-    using UnityEngine.UI;
-    public class Tester : MonoBehaviour {
-
 	public bool isTestAd;
 	public string bannerID;
 	public string interstitialID;
@@ -96,5 +91,4 @@ _this script can be found in demo project [HERE](https://github.com/Yash-Kansaga
 		if(Input.GetKeyUp(KeyCode.Escape)){
 			Application.Quit();
 		}
-	}
-    }`
+	}`
