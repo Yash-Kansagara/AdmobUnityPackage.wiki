@@ -54,41 +54,40 @@ This delegate is called when interstitial is loaded successfully.
 _this script can be found in demo project [HERE](https://github.com/Yash-Kansagara/AdmobAds)._  
 
 
-`
-	public bool isTestAd;
-	public string bannerID;
-	public string interstitialID;
+`	public bool isTestAd;`
+	`public string bannerID;`
+	`public string interstitialID;`
 
-	public void Init () {
-		AdManager.instance.Init ( bannerID, AdManager.BannerPosition.TOP, isTestAd, interstitialID );
-	}
+	`public void Init () {`
+		`AdManager.instance.Init ( bannerID, AdManager.BannerPosition.TOP, isTestAd, interstitialID );`
+	`}`
 
-	public void loadBanner(){
-		AdManager.instance.LoadAndShowBanner ();
-	}
+	`public void loadBanner(){`
+		`AdManager.instance.LoadAndShowBanner ();`
+	`}`
 
-	public void showBanner(){
-		AdManager.instance.ShowBanner ();
-	}
+	`public void showBanner(){`
+		`AdManager.instance.ShowBanner ();`
+	`}`
 
-	public void hideBanner(){
-		AdManager.instance.HideBanner ();
-	}
+	`public void hideBanner(){`
+		`AdManager.instance.HideBanner ();`
+	`}`
 
-	public void LoadInterstitial(){
-		AdManager.instance.LoadInterstitial ();
-		Debug.Log("Loading...");
-		AdManager.instance.onInterstitialLoaded = delegate {
-			Debug.Log("Interstitial Loaded");
-		};
-	}
+	`public void LoadInterstitial(){`
+		`AdManager.instance.LoadInterstitial ();`
+		`Debug.Log("Loading...");`
+		`AdManager.instance.onInterstitialLoaded = delegate {`
+			`Debug.Log("Interstitial Loaded");`
+		`};`
+	`}`
 
-	public void ShowInterstitial(){
-		AdManager.instance.ShowInterstitial ();
-	}
+	`public void ShowInterstitial(){`
+		`AdManager.instance.ShowInterstitial ();`
+	`}`
 
-	public void Update(){
-		if(Input.GetKeyUp(KeyCode.Escape)){
-			Application.Quit();
-		}
-	}`
+	`public void Update(){`
+		`if(Input.GetKeyUp(KeyCode.Escape)){`
+			`Application.Quit();`
+		`}`
+	`}`
